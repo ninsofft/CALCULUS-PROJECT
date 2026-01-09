@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Multivariable Calculus Assistant",
+  "description": "An interactive educational tool to visualize multivariable calculus concepts. Select a function and a point to see partial derivatives, the gradient vector, and a 3D surface plot with the direction of steepest ascent. Includes AI-powered explanations of the graph's behavior.",
+  "requestFramePermissions": []
+}
